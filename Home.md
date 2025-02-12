@@ -1,7 +1,7 @@
 # Welcome to the TARgv24---Anna-Oleks wiki!
 ## Kategooriad
 - [01 - Lineaarsed programmid](https://github.com/AnnaOleks/TARgv24---Anna-Oleks/tree/master/01%20-%20Lineaarsed%20programmid)
-- [02 - Valikud](https://github.com/AnnaOleks/TARgv24---Anna-Oleks/wiki/_new)
+- [02 - Valikud](https://github.com/AnnaOleks/TARgv24---Anna-Oleks/wiki/Valikud)
 - [03 - Kordused](https://github.com/AnnaOleks/TARgv24---Anna-Oleks/tree/master/03%20-%20Kordused)
 - [04 - Järjend.List](https://github.com/AnnaOleks/TARgv24---Anna-Oleks/tree/master/04%20-%20J%C3%A4rjend.List)
 - [05 - Kasutajate funktsioonid](https://github.com/AnnaOleks/TARgv24---Anna-Oleks/tree/master/05%20-%20Kasutajate%20funktsioonid)
